@@ -1,0 +1,34 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+client_secret*.json
+token*.json
+credentials*.json
+*.pickle
+
+# Local state and data
+progress/
+*.csv
+!tests/fixtures/*.csv
+report*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
